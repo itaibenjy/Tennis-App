@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "794856970480",
+    "project_id": "tennis-app-738de",
+    "storage_bucket": "tennis-app-738de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:794856970480:android:52932408c6a82b96ecca35",
+        "android_client_info": {
+          "package_name": "com.tennisapp.tennis_score_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "794856970480-o7qgkddrd2slojbrgcip6s9vu8hsteta.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcsus9U0CrN-5ituBXUGl5Ub2HUmmnriU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "794856970480-o7qgkddrd2slojbrgcip6s9vu8hsteta.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "794856970480-b0k7shpd3o5tb53d7e38ddsl3b0o6l23.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.tennisapp.tennisScoreApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
